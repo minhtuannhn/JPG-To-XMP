@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+ExifXmpSync.lrplugin/pending_apply.lua
+ExifXmpSync.lrplugin/sync_status.log
+.vscode/
+.idea/
